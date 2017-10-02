@@ -42,6 +42,7 @@
 ・商品名　product_name varchar  
 ・購入数　product_num  int  
 ・商品価格   product_price  int  
+・商品写真　product_img varchar  
 ・作成時間　created datetime default:now  
 ・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint ・default:0  
