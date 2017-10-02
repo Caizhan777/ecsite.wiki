@@ -6,6 +6,8 @@
 ・商品価格　product_price int nn  
 ・在庫数　product_num int nn  
 ・商品写真　product_img varchar  
+・作成時間　created datetime default:now  
+・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint default:0  
   
 ## ユーザー情報テーブル・users  
@@ -15,32 +17,28 @@
 ・ユーザー名前　 user_name varchar  
 ・ユーザー電話番号 user_tel varchar  
 ・ユーザー住所　 user_address varchar  
+・作成時間　created datetime default:now  
+・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint default:0  
-  
-  
-## カート情報テーブル・cart  
-・ID　id int autoIncreament  
-・ユーザーID　user_id  varchar nn  
-・商品ID　product_id  varchar nn  
-・購入数 buy_num int  
-・購入時間　cart_time datetime　default:now  
-・削除フラグ　del_flg　smallint default:0  
-  
-  
-## オーダー情報テーブル  
+     
+## オーダー情報テーブル order  
 ・ID　id int pk/autoIncreament  
 ・ユーザーID　user_id  varchar  
-・商品ID　product_id  varchar  
 ・住所 order_address varchar nn  
 ・電話番号 order_tel  varchar nn  
-・購入時間　order_time datetime　default:now  
+・名前 order_name varchar nn  
+・email order_address varchar nn  
 ・クレジットカードナンバー　varchar nn  
+・作成時間　created datetime default:now  
+・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint ・default:0  
+・支払い済みフラグ buy_flg smallint ・default:0  
 
 
 ## オーダー詳細情報テーブル  
 ・ID　id int pk/autoIncreament  
 ・オーダーID　order_id int fk(order.id)  
+・商品名　product_name varchar  
 ・商品ID product_id  varchar  
 ・購入数　product_num  varchar  
 ・商品価格   product_price  
