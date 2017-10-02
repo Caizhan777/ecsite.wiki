@@ -27,7 +27,7 @@
 ・住所 order_address varchar nn  
 ・電話番号 order_tel  varchar nn  
 ・名前 order_name varchar nn  
-・email order_address varchar nn  
+・email order_email varchar nn  
 ・クレジットカードナンバー　varchar nn  
 ・作成時間　created datetime default:now  
 ・更新時間　updated datetime  
