@@ -38,10 +38,10 @@
 ## オーダー詳細情報テーブル  
 ・ID　id int pk/autoIncreament  
 ・オーダーID　order_id int fk(order.id)  
-・商品名　product_name varchar  
 ・商品ID product_id  varchar  
+・商品名　product_name varchar  
 ・購入数　product_num  int  
-・商品価格   product_price  int
+・商品価格   product_price  int  
 ・作成時間　created datetime default:now  
 ・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint ・default:0  
