@@ -40,8 +40,10 @@
 ・オーダーID　order_id int fk(order.id)  
 ・商品名　product_name varchar  
 ・商品ID product_id  varchar  
-・購入数　product_num  varchar  
-・商品価格   product_price  
+・購入数　product_num  int  
+・商品価格   product_price  int
+・作成時間　created datetime default:now  
+・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint ・default:0  
   
   
