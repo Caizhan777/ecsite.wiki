@@ -21,7 +21,7 @@
 ・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint default:0  
      
-## オーダー情報テーブル order  
+## オーダー情報テーブル orders  
 ・ID　id int pk/autoIncreament  
 ・ユーザーID　user_id  varchar  
 ・住所 order_address varchar nn  
@@ -38,7 +38,7 @@
 ## オーダー詳細情報テーブル order_detail  
 ・ID　id int pk/autoIncreament  
 ・オーダーID　order_id int fk(order.id)  
-・商品ID product_id  varchar  
+・商品ID product_id  int  
 ・商品名　product_name varchar  
 ・購入数　product_num  int  
 ・商品価格   product_price  int  
