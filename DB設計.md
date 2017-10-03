@@ -13,7 +13,7 @@
 ## ユーザー情報テーブル・users  
 ・ID　id int pk/autoIncreament  
 ・ユーザーEMAIL　user_email varchar nn/uq  
-・ユーザーパスワード　 user_password int nn  
+・ユーザーパスワード　 user_password varchar nn  
 ・ユーザー名前　 user_name varchar  
 ・ユーザー電話番号 user_tel varchar  
 ・ユーザー住所　 user_address varchar  
@@ -28,7 +28,7 @@
 ・電話番号 order_tel  varchar nn  
 ・名前 order_name varchar nn  
 ・email order_email varchar nn  
-・クレジットカードナンバー　varchar nn  
+・クレジットカードナンバー credit_code varchar nn  
 ・作成時間　created datetime default:now  
 ・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint ・default:0  
