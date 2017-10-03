@@ -49,5 +49,5 @@
 
 ## 支払い状態詳細情報テーブル mtb_order_status  
 ・ID　id int pk/autoIncreament  
-・状態名 status_name pk
+・状態名 status_name fk
   
